@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="All rights reserved"
+
+[[mods]]
+modId="lostfilm"
+version="${file.jarVersion}"
+displayName="Lost Temple Film"
+description='''Automatic cinematic film: The Secret of the Lost Temple (Ali and Mamad).'''
+
+[[dependencies.lostfilm]]
+    modId="forge"
+    mandatory=true
+    versionRange="[40,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.lostfilm]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.18.2,1.19)"
+    ordering="NONE"
+    side="BOTH"

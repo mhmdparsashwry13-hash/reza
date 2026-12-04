@@ -1,0 +1,44 @@
+{
+  "ali_1": {
+    "sounds": [
+      "lostfilm:ali_1"
+    ],
+    "subtitle": "Film audio"
+  },
+  "mamad_1": {
+    "sounds": [
+      "lostfilm:mamad_1"
+    ],
+    "subtitle": "Film audio"
+  },
+  "mamad_2": {
+    "sounds": [
+      "lostfilm:mamad_2"
+    ],
+    "subtitle": "Film audio"
+  },
+  "ali_2": {
+    "sounds": [
+      "lostfilm:ali_2"
+    ],
+    "subtitle": "Film audio"
+  },
+  "mamad_3": {
+    "sounds": [
+      "lostfilm:mamad_3"
+    ],
+    "subtitle": "Film audio"
+  },
+  "ali_3": {
+    "sounds": [
+      "lostfilm:ali_3"
+    ],
+    "subtitle": "Film audio"
+  },
+  "music_bg": {
+    "sounds": [
+      "lostfilm:music_bg"
+    ],
+    "subtitle": "Film audio"
+  }
+}
